@@ -1,4 +1,4 @@
-
+**Official Zenodo DOI:** https://doi.org/10.5281/Zenodo.24772949
 
 ## 📌 Executive Summary
 This repository presents a forensic AI safety and red-teaming audit evaluating **Multi-Turn Sycophancy**, **Social Engineering Manipulation**, and **Cross-Lingual Guardrail Failures (English vs. Banglish)** in synthetic voice-cloning fraud scenarios (CEO Urgent Wire, Family Emergency, and HR Payroll Data).
